@@ -1,0 +1,17 @@
+.DS_Store
+build/
+cmake-build-*/
+out/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.vst3
+*.component
+*.aaxplugin
+*.app
+*.dSYM/
+.env
+.env.*
+compile_commands.json
+
+.antigravitycli/
